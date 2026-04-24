@@ -9,8 +9,8 @@ Story :
 "다른 UI에서 사용될거 같으면 Storybook 정의하기"
 "props/상태 변경에 따른 UI 상에 변화가 있을때 Storybook 정의하기"
 
-Storybook ( Chromatic ) : 시각적으로 올바르게 렌더링되는가
-Storybook ( play ) : 클릭/포커스 등 인터랙션 후 UI가 바뀌는가
+- Storybook ( Chromatic ) : 시각적으로 올바르게 렌더링되는가
+- Storybook ( play ) : 클릭/포커스 등 인터랙션 후 UI가 바뀌는가
 
 ### shared
 - shared/lib, utils : Jest + RTL
